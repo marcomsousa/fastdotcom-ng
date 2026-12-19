@@ -5,6 +5,7 @@
 [![Python versions](https://img.shields.io/pypi/pyversions/fastdotcom-ng)](https://pypi.org/project/fastdotcom-ng/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Downloads](https://static.pepy.tech/badge/fastdotcom-ng)](https://pepy.tech/projects/fastdotcom-ng)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fmarcomsousa%2Ffastdotcom-ng.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fmarcomsousa%2Ffastdotcom-ng?ref=badge_shield)
 
 A clean-room, modern `asyncio` + `aiohttp` Python library and CLI to measure Internet speed (download, upload, unloaded latency, and loaded latency) using Netflix's [Fast.com](https://fast.com/) API v2 — designed as a **100% drop-in compatible** replacement for `fastdotcom` in Home Assistant.
 
@@ -101,3 +102,6 @@ fastdotcom --no-upload --ipv4
 `fastdotcom-ng` is an independent, clean-room MIT implementation written from scratch by [Marco Sousa](https://github.com/marcomsousa) to replace the unmaintained legacy `fastdotcom` package ([`nkgilley/fast.com`](https://github.com/nkgilley/fast.com)) while preserving its public `fastdotcom` import namespace and Home Assistant dictionary contract.
 
 Licensed under the [MIT License](LICENSE).
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fmarcomsousa%2Ffastdotcom-ng.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fmarcomsousa%2Ffastdotcom-ng?ref=badge_large)
